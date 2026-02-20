@@ -1,4 +1,4 @@
-# Weather Scene Classification via InceptionV3 Transfer Learning 
+# Weather Scene Classification via InceptionV3
 
 This project implements a high-performance deep learning pipeline for weather image classification using the InceptionV3 architecture.  
 The system leverages pretrained multi-scale convolutional representations and adapts them through progressive transfer learning and controlled fine-tuning.
