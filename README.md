@@ -59,7 +59,7 @@ The architecture exploits multi-scale processing inherent to Inception modules, 
 
 ### Feature Extraction Stage
 
-![Feature Extraction Training Results]("Feature Extraction using Transfer Learning Results.png")
+![Feature Extraction Training Results](Feature%20Extraction%20using%20Transfer%20Learning%20Results.png) 
 
 Observations:
 
@@ -72,7 +72,7 @@ Observations:
 
 ### Fine-Tuning Stage
 
-![Fine Tuning Training Results]("Fine Tuning Results.png")
+![Fine Tuning Training Results](Fine%20Tuning%20Results.png)
 
 Observations:
 
